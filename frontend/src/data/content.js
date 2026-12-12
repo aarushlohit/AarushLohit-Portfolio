@@ -54,6 +54,30 @@ export const projects = [
     ],
     disclosures: [
       {
+        program: '379 NIC / S3WaaS Portals & Kanniyakumari District Portal',
+        impact:
+          'CVSS 9.8 unauthenticated admin takeover via CF7DB AJAX endpoint + default seeded credentials across 38 TN district portals & 341 nic.in hosts; 8,500+ citizen records safeguarded',
+        certIn: 'CERTIn-92544326 (Fixed) · CERTIn-63616726',
+      },
+      {
+        program: 'Ferrari Responsible Disclosure Programme',
+        impact:
+          'Exposed MiCollab AWV component (CVE-2026-133323, CVSS 10.0 range) & direct Azure App Service origin exposure bypassing Azure Front Door',
+        certIn: 'Responsible Disclosure (Nov 2026)',
+      },
+      {
+        program: 'World Book of Records UK (worldbookofrecords.uk)',
+        impact:
+          '15 security issues (3 Critical) including 6 active unauthenticated web-root backdoors exposing live MySQL credentials & source code',
+        certIn: 'WBR-BB-2026-001',
+      },
+      {
+        program: 'NUKEPC.in Support Platform (support.nukepc.in)',
+        impact:
+          'Authorized assessment uncovering unauthenticated account takeover, mass PII exposure, privilege escalation, and admin creation vectors',
+        certIn: 'Authorized Disclosure (Aug 2026)',
+      },
+      {
         program: 'Major Digital News Media Network',
         impact:
           '17+ Critical Vulnerabilities · Full Database Takeover & 10,000+ employee PII records exposed (identity photos, precise GPS coordinates, phone numbers, email addresses)',

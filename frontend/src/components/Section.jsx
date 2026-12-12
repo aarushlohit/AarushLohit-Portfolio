@@ -4,30 +4,33 @@ export function Section({
   id,
   title,
   eyebrow,
+  icon = '🪵',
   children,
   className = '',
   sectionClassName = '',
+  maxWidth = 'max-w-5xl',
 }) {
   return (
     <section
       id={id}
-      className={`scroll-mt-28 py-16 sm:py-24 ${sectionClassName}`}
+      className={`scroll-mt-24 py-16 sm:py-20 relative ${sectionClassName}`}
     >
       <MotionSection className={className}>
-        <div className="mx-auto max-w-3xl px-4 sm:px-6">
+        <div className={`mx-auto ${maxWidth} px-4 sm:px-6`}>
           {(eyebrow || title) && (
-            <header className="mb-10">
+            <div className="mb-12 text-center flex flex-col items-center">
               {eyebrow && (
-                <p className="mb-2 font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-neutral-500 dark:text-neutral-500">
-                  {eyebrow}
-                </p>
+                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#f2e6cb] dark:bg-[#1a2c3d] border border-[#d5c39e] dark:border-[#2f4963] font-display text-xs font-bold uppercase tracking-wider text-[#634220] dark:text-[#9bc2e5] mb-3">
+                  <span>{icon}</span>
+                  <span>{eyebrow}</span>
+                </div>
               )}
               {title && (
-                <h2 className="font-display text-2xl font-semibold tracking-tight text-neutral-900 sm:text-[1.75rem] dark:text-neutral-50">
+                <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[#3b2a1a] dark:text-[#f2f7fc] drop-shadow-sm">
                   {title}
                 </h2>
               )}
-            </header>
+            </div>
           )}
           {children}
         </div>
